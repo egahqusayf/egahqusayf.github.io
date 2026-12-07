@@ -147,6 +147,48 @@
   ],
   "projects": [
     {
+      "title": "Go2 Domain Randomization & Sim-to-Sim Transfer",
+      "kicker": "NEW · LEGGED ROBOTICS / SIM-TO-SIM",
+      "category": "AI / Robotics",
+      "year": "2026",
+      "description": "How wide should domain randomization be for a quadruped to survive a different physics engine? 32 Unitree Go2 walking policies trained in Isaac Lab and tested on the same 71 conditions in Isaac Lab and two MuJoCo models.",
+      "image": "assets/img/project/dr_sim2sim_go2/00_cover_bg.jpg",
+      "link": "projects/dr-sim2sim-go2.html",
+      "tags": [
+        "Isaac Lab",
+        "MuJoCo",
+        "RSL-RL PPO",
+        "Reinforcement Learning"
+      ],
+      "metrics": [
+        "32 PPO policies",
+        "3 simulators, 71 conditions",
+        "Off-nominal falls 30% → 9%"
+      ],
+      "featured": true
+    },
+    {
+      "title": "Robust Restaurant Delivery Robot",
+      "kicker": "ROBOTICS / REINFORCEMENT LEARNING",
+      "description": "Domain randomization vs. state-adversarial PPO for a simulated delivery robot: 20 trained policies tested on 140 shifted-dynamics, sensor-noise and attack conditions, with every hypothesis checked against the evidence.",
+      "image": "assets/img/project/robust_delivery_robot/00_cover_bg.png",
+      "link": "projects/robust-restaurant-delivery-robot.html",
+      "category": "AI / Robotics",
+      "year": "2026",
+      "tags": [
+        "PyTorch",
+        "Stable-Baselines3",
+        "Gymnasium",
+        "Reinforcement Learning"
+      ],
+      "featured": true,
+      "metrics": [
+        "20 PPO policies",
+        "140 test conditions",
+        "Bootstrap-tested claims"
+      ]
+    },
+    {
       "title": "Local AI Document Intelligence",
       "kicker": "FEATURED · LOCAL AI / RAG",
       "description": "A local-first multi-PDF question answering application with semantic retrieval, TF-IDF fallback, page-level citations, extractive answers, and optional Ollama generation.",
@@ -181,7 +223,7 @@
         "Streamlit"
       ],
       "featured": true,
-      "kicker": "NEW · DEFENSIVE AI / CYBERSECURITY",
+      "kicker": "FEATURED · DEFENSIVE AI / CYBERSECURITY",
       "metrics": [
         "99.55% accuracy",
         "16K holdout flows",
@@ -262,23 +304,23 @@
         "url": "https://linkedin.com/in/egahqusayf"
       },
       {
-        "label": "Instagram Projects",
-        "url": "https://instagram.com/egah.projects"
+        "label": "Instagram",
+        "url": "https://instagram.com/egahqusayf"
       }
     ]
   },
   "stats": [
     {
-      "value": "2024",
-      "label": "Head of Airlangga University Robotics Community"
+      "value": "Research Intern",
+      "label": "I²Lab, Taipei Tech (NTUT) · PI: Asst. Prof. Chi-Yun Liu"
     },
     {
-      "value": "6 Teams",
-      "label": "Qualified for National Competitions"
+      "value": "3 Robot Platforms",
+      "label": "Currently working on humanoid, quadruped and arm robots"
     },
     {
-      "value": "Top 6",
-      "label": "University Ranking at the Indonesian Robot Contest"
+      "value": "Isaac Lab · RL",
+      "label": "Tools & methods: NVIDIA Isaac Lab, reinforcement learning"
     }
   ]
 }
