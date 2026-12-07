@@ -334,7 +334,7 @@ $('#floating-top')?.addEventListener('click', () => scrollTo({ top: 0, behavior:
 addEventListener('resize', updateJourneyCount);
 
 /* ---------- Boot ---------- */
-fetch('data/content.json')
+fetch('data/content.json', { cache: 'no-cache' })
   .then(response => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
