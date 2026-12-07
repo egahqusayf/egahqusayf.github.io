@@ -7,20 +7,20 @@
   "hero": {
     "eyebrow": "ROBOTICS · ARTIFICIAL INTELLIGENCE · SOFTWARE",
     "title": "I build intelligent systems that move from idea to working product.",
-    "subtitle": "Robotics & Artificial Intelligence student at Universitas Airlangga, focused on local AI, computer vision, automation, and technical leadership.",
+    "subtitle": "Robotics & AI Engineering graduate of Universitas Airlangga, now a Research Intern at I²Lab, Taipei Tech, working on reinforcement learning for legged and manipulation robots.",
     "tagline": "Open to AI engineering, software, robotics, research, and collaborative product work."
   },
   "about": {
     "text": "I combine engineering, software, and leadership to turn technical ideas into systems that can be demonstrated, tested, and improved. My work spans artificial intelligence, robotics competitions, data science, and student-led initiatives. I value clear architecture, grounded evaluation, useful documentation, and solutions that work under real device constraints.",
     "skills": [
+      "Reinforcement Learning",
+      "NVIDIA Isaac Lab",
+      "MuJoCo",
+      "ROS 2",
       "Python",
-      "Artificial Intelligence",
+      "PyTorch",
       "Computer Vision",
       "NLP",
-      "Information Retrieval",
-      "Robotics",
-      "Embedded Systems",
-      "Streamlit",
       "Machine Learning",
       "Technical Leadership"
     ]
@@ -83,7 +83,7 @@
     {
       "id": "journey-2023-social",
       "year": "2023",
-      "title": "Staf of Social & Environmental Ministry 2023",
+      "title": "Staff of Social & Environmental Ministry 2023",
       "image": "assets/img/journey/bem-2024.jpg",
       "short": "Lead Organizer of a Student Blood Donation Program involving 50+ student donors, alongside community service activities at an inclusive children’s foundation and beach clean-up programs in Surabaya.",
       "description": "Lead Organizer of a Student Blood Donation Program involving 50+ student donors, alongside community service activities at an inclusive children’s foundation and beach clean-up programs in Surabaya."
@@ -143,6 +143,14 @@
       "image": "assets/img/journey/pm-bem.jpeg",
       "short": "Initiated a community empowerment program focused on optimizing circular economy practices for dairy cattle farmers through technology-based waste processing innovations and social community empowerment in Bermi , Krucil . Played a crucial role as the core team responsible for handling and developing the technological aspects of the program.",
       "description": "Initiated a community empowerment program focused on optimizing circular economy practices for dairy cattle farmers through technology-based waste processing innovations and social community empowerment in Bermi Village, Krucil District. Played a crucial role as the core team responsible for handling and developing the technological aspects of the program."
+    },
+    {
+      "id": "journey-2026-outstanding-graduate",
+      "year": "2026",
+      "title": "2nd Outstanding Graduate – Faculty of Advanced Technology and Multidiscipline, Universitas Airlangga",
+      "image": "assets/img/journey/outstanding-graduate-2026.jpg",
+      "short": "Awarded 2nd Outstanding Graduate at faculty level in Robotics and Artificial Intelligence Engineering, Faculty of Advanced Technology and Multidiscipline (FTMM), Universitas Airlangga, graduation period 264.",
+      "description": "Awarded 2nd Outstanding Graduate at faculty level in Robotics and Artificial Intelligence Engineering, Faculty of Advanced Technology and Multidiscipline (FTMM), Universitas Airlangga, graduation period 264."
     }
   ],
   "projects": [
