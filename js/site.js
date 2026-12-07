@@ -188,6 +188,7 @@ function openPreview(item) {
   $('#preview-tags').innerHTML = (item.tags || []).map(tag => `<span>${escapeHtml(tag)}</span>`).join('');
   const link = $('#preview-link');
   link.hidden = !item.link;
+  link.style.display = item.link ? '' : 'none';
   if (item.link) link.href = item.link;
   const sheet = $('#preview');
   sheet.classList.add('open');
